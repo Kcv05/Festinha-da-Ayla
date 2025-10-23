@@ -1,0 +1,20 @@
+# Ignorar arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de jogos e aplicações
+Documentos/
+Downloads/
+Videos/
+Music/
+Pictures/
+
+# Ignorar arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Ignorar arquivos de configuração do sistema
+*.ini
+*.cfg
+*.dat
